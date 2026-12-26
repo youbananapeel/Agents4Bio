@@ -1,0 +1,246 @@
+schema_version: '0.4'
+paper_id: PMC13873609
+claims:
+- claim_id: PMC13873609.c01
+  context_id: c01
+  backed_by:
+  - e01
+  locator:
+    section: Results
+    figure_or_table: null
+    quote: There were 47 observed deaths compared with 16.24 expected deaths, yielding an overall SMR of 2.89 (95% CI 2.13-3.85).
+  subject:
+    kind: disease
+    id: MONDO:0005301
+    label: multiple sclerosis
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    id: EFO:0004352
+    label: mortality
+  direction: increase
+  comparison:
+    type: survival
+    comparator:
+      label: general population
+  reported_stats:
+    smr: 2.89
+    ci:
+      low: 2.13
+      high: 3.85
+      level: 95
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+- claim_id: PMC13873609.c02
+  context_id: c01
+  backed_by:
+  - e01
+  locator:
+    section: Results
+    figure_or_table: null
+    quote: Across 5,299.09 person-years at risk, 47 deaths occurred, yielding a CMR of 8.87 deaths per 1,000 person-years (95% exact Poisson CI 6.52-11.79).
+  subject:
+    kind: disease
+    id: MONDO:0005301
+    label: multiple sclerosis
+  predicate: occurs_in
+  object:
+    kind: measured_outcome
+    label: crude mortality rate
+  direction: present
+  reported_stats:
+    value: 8.87
+    unit: deaths_per_1000_person_years
+    ci:
+      low: 6.52
+      high: 11.79
+      level: 95
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: text
+- claim_id: PMC13873609.c03
+  context_id: c01
+  backed_by:
+  - e01
+  locator:
+    section: Results
+    figure_or_table: null
+    quote: Total YLL was 914.11 years, with a mean of 19.45 years lost per deceased patient, indicating substantial premature mortality despite relatively advanced age at death.
+  subject:
+    kind: measured_outcome
+    label: years of life lost
+    unit: years
+  predicate: occurs_in
+  object:
+    kind: disease
+    id: MONDO:0005301
+    label: multiple sclerosis
+  direction: present
+  reported_stats:
+    mean: 19.45
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: text
+- claim_id: PMC13873609.c04
+  context_id: c01
+  backed_by:
+  - e01
+  locator:
+    section: Results
+    figure_or_table: null
+    quote: An exploratory comparison yielded a female-to-male SMR ratio of 1.93 (exact conditional 95% CI 0.98–4.08; two-sided p = 0.0522).
+  subject:
+    kind: disease
+    id: MONDO:0005301
+    label: multiple sclerosis
+  predicate: differs_between
+  object:
+    kind: disease
+    label: women
+  direction: increase
+  comparison:
+    type: two_group
+    comparator:
+      label: men
+  reported_stats:
+    smr_female: 3.58
+    smr_male: 1.85
+    smr_ratio: 1.93
+    ci:
+      low: 0.98
+      high: 4.08
+      level: 95
+    p_value: 0.0522
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: suggested
+  rests_on: text
+- claim_id: PMC13873609.c05
+  context_id: c01
+  backed_by:
+  - e01
+  locator:
+    section: Results
+    figure_or_table: null
+    quote: In the multivariable time-dependent Cox model accounting for delayed entry, EDSS ≥6 was strongly associated with mortality (HR 13.70, 95% CI 4.64-40.44; p < 0.001).
+  subject:
+    kind: measured_outcome
+    label: disability (EDSS ≥6)
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    id: EFO:0004352
+    label: mortality
+  direction: increase
+  comparison:
+    type: survival
+  reported_stats:
+    hazard_ratio: 13.7
+    ci:
+      low: 4.64
+      high: 40.44
+      level: 95
+    p_value:
+      value: 0.001
+      relation: below
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+- claim_id: PMC13873609.c06
+  context_id: c01
+  backed_by:
+  - e01
+  locator:
+    section: Results
+    figure_or_table: null
+    quote: Older age at symptom onset was also independently associated with mortality
+  subject:
+    kind: measured_outcome
+    label: age at symptom onset
+    unit: years
+  predicate: positively_associated_with
+  object:
+    kind: measured_outcome
+    id: EFO:0004352
+    label: mortality
+  direction: increase
+  comparison:
+    type: survival
+  reported_stats:
+    hazard_ratio: 1.053
+    ci:
+      low: 1.017
+      high: 1.091
+      level: 95
+    p_value: 0.0038
+  significance: significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+- claim_id: PMC13873609.c07
+  context_id: c01
+  backed_by:
+  - e01
+  locator:
+    section: Results
+    figure_or_table: null
+    quote: whereas male sex was not (HR 1.094, 95% CI 0.527–2.273; p = 0.809) (Table 3).
+  subject:
+    kind: phenotype
+    label: male sex
+  predicate: not_associated_with
+  object:
+    kind: measured_outcome
+    id: EFO:0004352
+    label: mortality
+  direction: 'null'
+  comparison:
+    type: survival
+  reported_stats:
+    hazard_ratio: 1.094
+    ci:
+      low: 0.527
+      high: 2.273
+      level: 95
+    p_value: 0.809
+  significance: not_significant
+  claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  rests_on: text
+- claim_id: PMC13873609.c08
+  context_id: c01
+  backed_by:
+  - e01
+  locator:
+    section: Results
+    figure_or_table: null
+    quote: Causes were determined for 43 individuals. The most frequent causes were respiratory infections (n = 15, 35%), cardiorespiratory failure (n = 7, 16%), cancer (n = 6, 14%, all women), sepsis (n = 3, 7%), and other isolated causes (renal failure, COVID-19, arterial ischemia).
+  subject:
+    kind: disease
+    label: respiratory infections
+  predicate: occurs_in
+  object:
+    kind: disease
+    id: MONDO:0005301
+    label: multiple sclerosis
+  direction: present
+  reported_stats:
+    numerator: 15
+    denominator: 43
+  significance: not_tested
+  claim_type: quantitative_result
+  asserted_strength: descriptive
+  author_certainty: demonstrated
+  rests_on: text
