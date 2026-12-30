@@ -1,0 +1,556 @@
+schema_version: '0.4'
+paper_id: PMC13832728
+claims:
+- claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  claim_id: PMC13832728.c01
+  backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: DSS
+  object:
+    kind: exposure
+    label: 42 years
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    sentence_sha256: 43132b47d4b358d809ce55bd1be3ca22073cbf746224da617eea136c62ea1cf5
+    short_anchor: Age 42 years vs 21
+  rests_on: both
+  comparison:
+    comparator:
+      label: 21 years
+    adjusted_for:
+    - label: not_reported
+    type: two_group
+  reported_stats:
+    OR: 1.23
+    ci:
+      level: 95
+      low: 1.08
+      high: 1.4
+  notes: per 21-year increment
+  context_id: ctx1
+- claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  claim_id: PMC13832728.c02
+  backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: DSS
+  object:
+    kind: exposure
+    label: Metastatic
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    sentence_sha256: 88a7dba5c26fb5d779d15921468ddee51b033cead60a74ade4a01bdb799cebc8
+    short_anchor: Stage Metastatic vs non‐metastatic 2.36
+  rests_on: both
+  comparison:
+    comparator:
+      label: non-metastatic
+    adjusted_for:
+    - label: not_reported
+    type: two_group
+  reported_stats:
+    OR: 2.36
+    ci:
+      level: 95
+      low: 1.94
+      high: 2.88
+  context_id: ctx1
+- claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  claim_id: PMC13832728.c03
+  backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: DSS
+  object:
+    kind: exposure
+    label: Appendicular bone
+  predicate: differs_between
+  direction: decrease
+  significance: not_significant
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    sentence_sha256: 811ec4546b220e22f84526a8228f75de2da44c645df5f79a5f3654e883d237cd
+    short_anchor: Tumour site Appendicular bone vs
+  rests_on: both
+  comparison:
+    comparator:
+      label: extraosseous
+    adjusted_for:
+    - label: not_reported
+    type: two_group
+  reported_stats:
+    OR: 0.86
+    ci:
+      level: 95
+      low: 0.67
+      high: 1.11
+  context_id: ctx1
+- claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  claim_id: PMC13832728.c04
+  backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: DSS
+  object:
+    kind: exposure
+    label: Axial bone
+  predicate: differs_between
+  direction: decrease
+  significance: not_significant
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    sentence_sha256: c829e250cb2b09f7702a210427df3c7e8b34d19795066bc53d58bf0e3f43ad30
+    short_anchor: Tumour site Axial bone vs
+  rests_on: both
+  comparison:
+    comparator:
+      label: extraosseous
+    adjusted_for:
+    - label: not_reported
+    type: two_group
+  reported_stats:
+    OR: 0.94
+    ci:
+      level: 95
+      low: 0.75
+      high: 1.17
+  context_id: ctx1
+- claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  claim_id: PMC13832728.c05
+  backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: DSS
+  object:
+    kind: exposure
+    label: ≤5 cm
+  predicate: differs_between
+  direction: decrease
+  significance: significant
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    sentence_sha256: 28fb71df9be84f8707996c5e5df644198888a93954c5ca518b06360bea0af36c
+    short_anchor: Tumour size ≤ 5 cm
+  rests_on: both
+  comparison:
+    comparator:
+      label: '>5 cm'
+    adjusted_for:
+    - label: not_reported
+    type: two_group
+  reported_stats:
+    OR: 0.52
+    ci:
+      level: 95
+      low: 0.4
+      high: 0.68
+  context_id: ctx1
+- claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  claim_id: PMC13832728.c06
+  backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: DSS
+  object:
+    kind: exposure
+    label: No surgery
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    sentence_sha256: b65b57590728c66ec7ff259d341d001192e683af8870ebf60d3e9b5f70147bf5
+    short_anchor: Surgery No surgery vs surgery
+  rests_on: both
+  comparison:
+    comparator:
+      label: surgery
+    adjusted_for:
+    - label: not_reported
+    type: two_group
+  reported_stats:
+    OR: 1.64
+    ci:
+      level: 95
+      low: 1.34
+      high: 2.0
+  context_id: ctx1
+- claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  claim_id: PMC13832728.c07
+  backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: DSS
+  object:
+    kind: exposure
+    label: No/unknown chemotherapy
+  predicate: differs_between
+  direction: increase
+  significance: not_significant
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    sentence_sha256: 59773809c1973cc9701abf6632737b5d57b684350fc73610fd641cece315916c
+    short_anchor: Chemotherapy No/unknown vs yes 1.33
+  rests_on: both
+  comparison:
+    comparator:
+      label: 'yes'
+    adjusted_for:
+    - label: not_reported
+    type: two_group
+  reported_stats:
+    OR: 1.33
+    ci:
+      level: 95
+      low: 0.95
+      high: 1.85
+  context_id: ctx1
+- claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  claim_id: PMC13832728.c08
+  backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: DSS
+  object:
+    kind: exposure
+    label: increasing age
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    sentence_sha256: 2502bb55e4917322037cb7df82f61f4584600dcaa8f6bcfbe8dbba9c5ab13950
+    short_anchor: Age was a significant continuous
+  rests_on: both
+  comparison:
+    comparator:
+      label: younger age
+    adjusted_for:
+    - label: not_reported
+    type: two_group
+  reported_stats:
+    OR: 1.23
+    ci:
+      level: 95
+      low: 1.08
+      high: 1.4
+  notes: per 21-year increment
+  context_id: ctx1
+- claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  claim_id: PMC13832728.c09
+  backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: DSS
+  object:
+    kind: exposure
+    label: Metastatic
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    sentence_sha256: d6f6fbf4cbde0881d314c544e3f01163557086831efaab47cb02d90883138831
+    short_anchor: Metastatic disease at diagnosis was
+  rests_on: both
+  comparison:
+    comparator:
+      label: non-metastatic
+    adjusted_for:
+    - label: not_reported
+    type: two_group
+  reported_stats:
+    OR: 2.36
+    ci:
+      level: 95
+      low: 1.94
+      high: 2.88
+  context_id: ctx1
+- claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  claim_id: PMC13832728.c10
+  backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: DSS
+  object:
+    kind: exposure
+    label: '>5 cm'
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    sentence_sha256: e786291df72d8f51fc60779c7b097cea761c3ee471146991c7d788a106e4ede8
+    short_anchor: Tumour size was also an
+  rests_on: both
+  comparison:
+    comparator:
+      label: ≤5 cm
+    adjusted_for:
+    - label: not_reported
+    type: two_group
+  reported_stats:
+    OR: 1.91
+    ci:
+      level: 95
+      low: 1.47
+      high: 2.48
+  context_id: ctx1
+- claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  claim_id: PMC13832728.c11
+  backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: DSS
+  object:
+    kind: exposure
+    label: No surgery
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    sentence_sha256: cdf1a52c20d952f546be0cc584511da4e0e2311addd839c939e6d2043347c4df
+    short_anchor: Absence of surgical treatment was
+  rests_on: both
+  comparison:
+    comparator:
+      label: surgery
+    adjusted_for:
+    - label: not_reported
+    type: two_group
+  reported_stats:
+    OR: 1.64
+    ci:
+      level: 95
+      low: 1.34
+      high: 2.0
+  context_id: ctx1
+- claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  claim_id: PMC13832728.c12
+  backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: DSS
+  object:
+    kind: exposure
+    label: Appendicular bone
+  predicate: differs_between
+  direction: decrease
+  significance: not_significant
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    sentence_sha256: 7eb53c5a8354f4a912c6267b42c8f5b2d6daadac595566afa071bae760d48837
+    short_anchor: In contrast, the primary site
+  rests_on: both
+  comparison:
+    comparator:
+      label: extraosseous
+    adjusted_for:
+    - label: not_reported
+    type: two_group
+  reported_stats:
+    OR: 0.86
+    ci:
+      level: 95
+      low: 0.67
+      high: 1.11
+  context_id: ctx1
+- claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  claim_id: PMC13832728.c13
+  backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: DSS
+  object:
+    kind: exposure
+    label: Axial bone
+  predicate: differs_between
+  direction: decrease
+  significance: not_significant
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    sentence_sha256: 7eb53c5a8354f4a912c6267b42c8f5b2d6daadac595566afa071bae760d48837
+    short_anchor: In contrast, the primary site
+  rests_on: both
+  comparison:
+    comparator:
+      label: extraosseous
+    adjusted_for:
+    - label: not_reported
+    type: two_group
+  reported_stats:
+    OR: 0.94
+    ci:
+      level: 95
+      low: 0.75
+      high: 1.17
+  context_id: ctx1
+- claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  claim_id: PMC13832728.c14
+  backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: DSS
+  object:
+    kind: exposure
+    label: No/unknown chemotherapy
+  predicate: differs_between
+  direction: increase
+  significance: not_significant
+  locator:
+    section: Results
+    figure_or_table: Table 2
+    sentence_sha256: 22dbb3c0a93707e3105f1f978419cf5f58e9e9427e383d41769e9b24ff0fba88
+    short_anchor: Chemotherapy was also not an
+  rests_on: both
+  comparison:
+    comparator:
+      label: 'yes'
+    adjusted_for:
+    - label: not_reported
+    type: two_group
+  reported_stats:
+    OR: 1.33
+    ci:
+      level: 95
+      low: 0.95
+      high: 1.85
+  context_id: ctx1
+- claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  claim_id: PMC13832728.c15
+  backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: DSS
+  object:
+    kind: exposure
+    label: No surgery
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  locator:
+    section: Results
+    figure_or_table: univariable Cox model restricted to non-metastatic subgroup
+    sentence_sha256: 66fdcf02d0f1720276d255689240bdfc69f4bb4e39f754d71ab4d285acb8a733
+    short_anchor: In a univariable Cox model
+  rests_on: both
+  comparison:
+    comparator:
+      label: surgery
+    type: two_group
+  reported_stats:
+    OR: 1.86
+    ci:
+      level: 95
+      low: 1.44
+      high: 2.42
+    p_value:
+      value: 0.001
+      relation: below
+  notes: n=643, 261 disease-specific deaths
+  context_id: ctx1
+- claim_type: quantitative_result
+  asserted_strength: associational
+  author_certainty: demonstrated
+  claim_id: PMC13832728.c16
+  backed_by:
+  - e1
+  subject:
+    kind: measured_outcome
+    label: DSS
+  object:
+    kind: exposure
+    label: No surgery
+  predicate: differs_between
+  direction: increase
+  significance: significant
+  locator:
+    section: Results
+    figure_or_table: multivariable model restricted to non-metastatic subgroup
+    sentence_sha256: 3a1f99c83b675b6527641e63ecb408c04033d8d85741f0345a3ce6c99545b03b
+    short_anchor: This association persisted after adjustment
+  rests_on: both
+  comparison:
+    comparator:
+      label: surgery
+    adjusted_for:
+    - label: age
+    - label: primary site group
+    - label: tumour size
+    - label: chemotherapy
+    type: two_group
+  reported_stats:
+    OR: 1.56
+    ci:
+      level: 95
+      low: 1.19
+      high: 2.04
+    p_value: 0.0016
+  notes: n=643, 261 disease-specific deaths
+  context_id: ctx1
